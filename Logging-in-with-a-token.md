@@ -9,5 +9,4 @@ This guide is for Chrome/Chromium-based browsers.
 - Type a message into a Discord message box.
 - Search typing in the requests tab.
 - Scroll down to the request headers and copy the Authorization field.
-- Paste your token into Qtcord! Ensure that you did not copy any spaces at the end of the token.
-- Click the login button!
+- Paste your token into Qtcord and click the login button!
